@@ -1,5 +1,3 @@
-# How to setup the environment and make changes to AmigoCloud-js
-
 ## Setting up the environment
 
 You should already have pip, virtualenv and npm installed.
@@ -41,11 +39,11 @@ Once you have made all the new changes, you can generate the new amigocloud.js, 
 
 ## Updating existing functionality or fixing bugs
 
-All the functions that are part of AmigoCloud-js are located in the /src folder, if you want to improve some existing function you should do it in this files. Running the grunt task will join all these files together.
+All the functions that are part of AmigoCloud-js are located in the /src folder, if you want to improve some existing function you should do it in these files. Running the grunt task will join all these files together.
 
 ## Adding new functions in the L.amigo object
 
-If you're adding completely new functionality you should add it under a new attribute in the src/amigocloud.js file. Lets say your adding the newMethods attribute:
+If you're adding completely new functionality you should add it under a new attribute in the src/amigocloud.js file. Let's say you're adding the newMethods attribute:
 
 First you should add it in its own file like:
 

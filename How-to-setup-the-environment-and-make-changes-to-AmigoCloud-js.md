@@ -35,13 +35,13 @@ Once you have made all the new changes, you can generate the new amigocloud.js, 
 
     grunt
 
-# Making changes
+## Making changes
 
-## Updating existing functionality or fixing bugs
+### Updating existing functionality or fixing bugs
 
 All the functions that are part of AmigoCloud-js are located in the /src folder, if you want to improve some existing function you should do it in these files. Running the grunt task will join all these files together.
 
-## Adding new functions in the L.amigo object
+### Adding new functions in the L.amigo object
 
 If you're adding completely new functionality you should add it under a new attribute in the src/amigocloud.js file. Let's say you're adding the newMethods attribute:
 
